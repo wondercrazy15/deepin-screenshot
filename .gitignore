@@ -4,3 +4,5 @@ repos.sh
 *.mo
 .gitignore
 locale/
+config.bat
+node_modules
