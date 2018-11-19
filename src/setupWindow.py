@@ -21,6 +21,9 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
+import utils.http_session
+import utils.transport
+import utils.session
 import pygtk
 import gtk
 
